@@ -1,2 +1,2 @@
 # Repositorio2
-Practica de crear mi primer repositorio tri1.25-03-2026
+Practica de crear repositorios tri1.25-03-2026
