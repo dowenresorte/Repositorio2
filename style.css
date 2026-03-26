@@ -1,0 +1,91 @@
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+
+}
+
+body {
+
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: beige;
+  margin: 2%;
+  animation: inicio 3s ease;
+}
+
+
+@keyframes inicio {
+
+  from {
+    opacity: 0;
+
+  }
+
+  to {
+
+    opacity: 1;
+
+  }
+}
+
+header {
+
+  background-color: rgb(158, 158, 158);
+  border: solid 4px black;
+
+}
+
+.hgroup {
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+
+}
+
+nav {
+
+  margin-top: 1%;
+  background-color: rgb(135, 127, 115);
+  border: solid 4px black;
+  display: flex;
+  justify-content: space-around;
+
+}
+
+.navegar ul {
+
+  list-style: none;
+  justify-content: space-around;
+  padding: 25px;
+  background-color: rgb(246, 210, 148);
+  border-radius: 20px;
+  margin: 3%;
+  transition: 0.4s ease;
+
+}
+
+.navegar ul:hover {
+
+  transform: scale(1.5);
+  background-color: 6rgba(246, 210, 148, 0.768);
+
+}
+
+.navegar a {
+
+  text-decoration: none;
+  color: aqua;
+  transition: 1.9s ease;
+
+}
+
+.navegar a:hover {
+
+  text-decoration: underline;
+  color: white;
+}
